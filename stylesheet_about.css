@@ -1,0 +1,87 @@
+html{
+  scroll-behavior: smooth;
+}
+.happy-monkey-regular {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.forsida{
+  background-color: #352F45;
+  color: #E4E4E4;
+  border: 2px solid #0f0f1b;
+  font-size: 1.2rem;
+}
+.hollow{
+  background-color: #565a75;
+  color: #DEDEDE;
+  border: 2px solid #0f0f1b;
+  font-size: 1.2rem;
+}
+.silksong{
+  background-color: #d23b36;
+  color: #E6E6E6;
+  border: 2px solid #0f0f1b;
+  font-size: 1.2rem;
+}
+h1{
+  text-align: center;
+  font-size: 4rem;
+  padding: 1rem;
+  margin: 0px;
+}
+.grid-container > div{
+  display: grid;
+  text-align: center;
+  margin: 1rem;
+  margin-bottom: 0px;
+}
+.text-left{
+    text-align: start;
+}
+.grid-container{
+  grid-template-columns: auto;
+  display: grid;
+}
+.grid-container > .grid-item{
+  text-decoration: none;
+  text-align: center;
+}
+.grid-container > .grid-item:link,.grid-container > .grid-item:visited{
+  background-color: #fafbf6;
+  color: #c6b7be;
+  border: 1px solid #0f0f1b;
+}
+.grid-container > .grid-item:hover{
+  background-color: #c6b7be;
+  color: #565a75;
+  border: 2px solid #0f0f1b;
+}
+.heimildir{
+  border-top: 2px solid #0f0f1b;
+}
+.heimild-text{
+  text-align: center;
+}
+@media screen and (min-width:600px){ 
+    
+}
+@media screen and (min-width:768px){
+    .col-2{
+        grid-template-columns: 1fr 1fr;
+    }
+    .col-3{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .col-5{
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+@media screen and (min-width:960px){ 
+    .col-5{
+      grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+}
+@media screen and (min-width:1280px){ 
+    
+}
